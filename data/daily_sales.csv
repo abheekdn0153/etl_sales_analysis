@@ -1,0 +1,6 @@
+transaction_id,product_id,quantity,price,sale_date,store_location
+TXN001,P001,2,499.99,12-01-2024,New York
+TXN002,P002,1,999.50,2024/01/12,
+TXN003,P003,-1,250,01-12-2024,Chicago
+TXN002,P002,1,999.50,2024/01/12,
+TXN004,P004,3,150.00,2024-01-12,Los Angeles
